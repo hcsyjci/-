@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجري المتقدم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">متجري</div>
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+            <button onclick="toggleCart()">عرض السلة</button>
+        </div>
+    </div>
+</header>
+
+<section class="products">
+    <h2>منتجاتنا</h2>
+    <div class="product-list">
+        <div class="product" data-id="1" data-price="50">
+            <img src="https://picsum.photos/200/150?1" alt="منتج 1">
+            <h3>منتج 1</h3>
+            <p>السعر: 50$</p>
+            <a href="product.html?id=1">عرض التفاصيل</a>
+            <button onclick="addToCart(this)">إضافة إلى السلة</button>
+        </div>
+        <div class="product" data-id="2" data-price="30">
+            <img src="https://picsum.photos/200/150?2" alt="منتج 2">
+            <h3>منتج 2</h3>
+            <p>السعر: 30$</p>
+            <a href="product.html?id=2">عرض التفاصيل</a>
+            <button onclick="addToCart(this)">إضافة إلى السلة</button>
+        </div>
+        <div class="product" data-id="3" data-price="20">
+            <img src="https://picsum.photos/200/150?3" alt="منتج 3">
+            <h3>منتج 3</h3>
+            <p>السعر: 20$</p>
+            <a href="product.html?id=3">عرض التفاصيل</a>
+            <button onclick="addToCart(this)">إضافة إلى السلة</button>
+        </div>
+    </div>
+</section>
+
+<div class="cart-modal" id="cart-modal">
+    <h3>السلة</h3>
+    <div id="cart-items"></div>
+    <p>الإجمالي: $<span id="cart-total">0</span></p>
+    <button onclick="checkout()">الدفع</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
